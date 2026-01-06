@@ -1,0 +1,15 @@
+﻿@model IEnumerable<EcommerceDemo.Models.Product>
+
+<h2>Products</h2>
+
+<div style="display:flex; gap:20px; flex-wrap: wrap;">
+@foreach (var product in Model)
+{
+    <div style="border:1px solid #ccc; padding:10px; width:150px; text-align:center;">
+        <img src="@product.ImageUrl" width="100" />
+        <h4>@product.Name</h4>
+        <p>₹@product.Price</p>
+        <button>Add to Cart</button>
+    </div>
+}
+</div>
